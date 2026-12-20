@@ -186,6 +186,7 @@ Systems that coordinate tasks, retries, schedules, dependencies, artifacts, and 
 | [Nextflow](https://github.com/nextflow-io/nextflow)          | Portable scientific pipelines         | Reproducible pipelines across local machines, HPC schedulers, Kubernetes, and cloud.              | Its DSL and dataflow model are specialized and take time to learn well.                |
 | [Snakemake](https://github.com/snakemake/snakemake)          | Readable research workflows           | Make-inspired Python workflow definitions popular in bioinformatics and computational science.    | Large deployments need disciplined profiles, environments, and executor configuration. |
 | [Temporal](https://github.com/temporalio/temporal)           | Durable application workflows         | Persists workflow execution so long-running service processes survive crashes and retries.        | Workflow determinism and event-history constraints shape application design.           |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ### Workflow engine boundaries
 
